@@ -37,7 +37,7 @@
 
 2\. 使用测试id实现激励广告和原生高级广告。
 
-[新图片](images／4593626-ad89befac4a1bc1f.png)
+[新图片](images/4593626-ad89befac4a1bc1f.png)
 
 # 写在最后
 

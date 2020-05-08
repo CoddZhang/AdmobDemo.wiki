@@ -37,7 +37,7 @@
 
 2\. 使用测试id实现激励广告和原生高级广告。
 
-![image](https://upload-images.jianshu.io/upload_images/4593626-ad89befac4a1bc1f.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](https://upload-images.jianshu.io/upload_images/4593626-ad89befac4a1bc1f.png?imageMogr2/auto-orient/strip|imageView2/2/w/582/format/webp)
 
 # 写在最后
 
